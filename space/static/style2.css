@@ -1,0 +1,28 @@
+body {
+background-image: url("../static/img/space3.jpg");
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+background-size: cover;
+}
+
+.navbar a {
+ color: white !important;
+}
+
+
+.info {
+  padding-top: 43vh;
+
+}
+
+
+.solarsystem {
+  padding-top: 40vh;
+
+}
+
+
+body {
+  overflow-x: hidden;
+}

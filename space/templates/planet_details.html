@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+
+{% block title %} {{ planet["name"] }} {% endblock %}
+
+{% block content %}
+<link rel="stylesheet" href="../static/style2.css">
+
+
+<a href="/" class="nav-link"><button type="button" class="btn btn-outline-light">Go Back</button> </a>
+
+<div class="row justify-content-center">
+
+    <div class="col-auto">
+ <h1 style="color:white;">Details about {{ planet["name"] }}</h1>
+ <div class="card bg-transparent border-0" style="width: 18rem;">
+<img src="/static/img/{{ planet['img'] }}" class="card-img-top" alt="Planet Img">
+<div class="card-body">
+<h5 class="card-title" style="color:white;">{{ planet["name"] }}</h5>
+<p class="card-text" style="color:white;">{{ planet["info"] }}</p>
+            </div>
+        </div>
+    </div>
+
+
+</div>
+
+<div class="container moreimg ">
+    <div class="row justify-content-between">
+<div class="col-auto" > <img src="/static/img/{{ planet['img2'] }}" class="card-img-top" alt="Planet Img" ></div>
+<div class="col-auto" > <img src="/static/img/{{ planet['img3'] }}" class="card-img-top" alt="Planet Img"></div>
+    </div>
+</div>
+
+
+{% endblock %}
+
