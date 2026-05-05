@@ -1,0 +1,44 @@
+body {
+background-image: url("../static/img/space.jpg");
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+background-size: cover;
+}
+
+.navbar a {
+ color: white !important;
+}
+
+
+.info {
+  padding-top: 30vh;
+
+}
+
+
+.solarsystem {
+  padding-top: 30vh;
+
+}
+
+
+body {
+  overflow-x: hidden;
+}
+
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 5%;
+}
+
+.carousel-control-prev {
+    left: 30%;
+}
+
+.carousel-control-next {
+    right: 30%;
+}
+
+
