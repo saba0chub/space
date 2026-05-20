@@ -1,0 +1,12 @@
+body {
+background-image: url("../static/img/space4.jpg");
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+background-size: cover;
+}
+
+.abouttxt{
+border: 2px solid black;
+
+}
