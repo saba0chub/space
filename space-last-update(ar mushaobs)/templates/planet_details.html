@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block title %} {{ planet.name }} {% endblock %}
+
+{% block content %}
+<a href="/" class="nav-link">⬅️ back</a>
+
+<div class="container">
+    <div class="row text-center">
+        <div class="col">
+              <h1 style="color:white">Details about {{ planet.name }}</h1>
+        </div>
+    </div>
+</div>
+
+<hr>
+
+<div class="row">
+    <div class="col">
+        <div class="card" style="width: 18rem;">
+            <img src="{{ url_for('static', filename='images/' + planet.image) }}"
+                 class="card-img-top"
+                 alt="Planet Image">
+
+            <div class="card-body">
+                <h5 class="card-title">{{ planet.name }}</h5>
+                <p class="card-text">{{ planet.description }}</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="col">
+        <h3>Reviews</h3>
+        {% for review in reviews %}
+        <p>{{ review.text }}</p>
+        {% endfor %}
+    </div>
+</div>
+{% endblock %}

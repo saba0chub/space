@@ -1,0 +1,34 @@
+{% extends 'base.html' %}
+
+{% block title %} PLANET PAGE {% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="row text-center">
+        <div class="col">
+            <h1 style="color:white">This is Planets page</h1>
+        </div>
+    </div>
+</div>
+
+
+<div class="row">
+    {% for planet in planets %}
+    <div class="col">
+        <div class="card" style="width: 18rem;">
+            <img src="/static/images/{{ planet.image }}" class="card-img-top" alt=" Poster Image">
+            <div class="card-body">
+                <h5 class="card-title">{{ planet.title }}</h5>
+                <p class="card-text">{{ movie.release_year }}</p>
+                <a href="/planet/{{ planet.id }}" class="btn btn-primary">See details</a>
+                {% if role == "admin" %}
+                    <a href="/delete_planet/{{ planet.id }}" class="btn btn-danger">Delete Planet</a>
+                    <a href="/update_planet/{{ planet.id }}" class="btn btn-info mt-2">Update Planet</a>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}
+
